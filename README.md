@@ -7,7 +7,7 @@
 
 
 роутинг:
-``` 
+```
 {
   "Name": "Doomcloud_RU_FakeDNS",
   "GlobalProxy": "true",
